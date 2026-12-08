@@ -3,12 +3,12 @@
     "ios": "https://apps.apple.com/br/app/simgescola/id6621184004",
     "version": "2.3.7",
     "version_android": "2.3.7",
-    "version_ios": "2.3.7",
+    "version_ios": "2.3.8",
     "notes": [
-        "Escolha do planejamento recusado antes de visualizar ou editar.",
-        "Correções na edição e sincronização de planejamentos offline.",
-        "Ajustes na galeria e nos horários ao trocar de dependente.",
-        "Melhorias nas mensagens de falha de conexão e nas tentativas de recarregamento.",
-        "Correções de carregamento e estabilidade."
+        "Escolha do planejamento recusado antes de visualizar ou editar",
+        "Correções na edição e sincronização de planejamentos offline",
+        "Ajustes na galeria e nos horários ao trocar de dependente",
+        "Melhorias nas mensagens de falha de conexão e nas tentativas de recarregamento",
+        "Correções de carregamento e estabilidade"
     ]
 }
